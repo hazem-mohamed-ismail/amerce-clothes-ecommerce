@@ -30,12 +30,12 @@ Amerce is a portfolio project that covers the main front-end flows of an online 
 ## Screenshots
 
 <p align="center">
-  <img src="https://placehold.co/1200x700.png?text=Home+Page" alt="Home page" width="49%" />
-  <img src="https://placehold.co/1200x700.png?text=Shop+Page" alt="Shop page" width="49%" />
+  <img src="/dist/assets/ReadMe/home.png" alt="Home page" width="49%" />
+  <img src="/dist/assets/ReadMe/shop.png" alt="Shop page" width="49%" />
 </p>
 <p align="center">
-  <img src="https://placehold.co/1200x700.png?text=Product+Details" alt="Product details page" width="49%" />
-  <img src="https://placehold.co/1200x700.png?text=Shopping+Cart" alt="Shopping cart" width="49%" />
+  <img src="/dist/assets/ReadMe/product.png" alt="Product details page" width="49%" />
+  <img src="/dist/assets/ReadMe/cart.png" alt="Shopping cart" width="49%" />
 </p>
 
 ## Features
